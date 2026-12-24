@@ -4,11 +4,13 @@
 The System for AI Lab (SAIL) at Georgia Tech, led by Prof. Alexey Tumanov, specializes in AI Systems: systems, resource management, and scheduling for LLMs, reasoning models, and physical AI, both on the edge and in the cloud. We co-design systems and AI algorithms to maximize intelligence per unit cost under both static and dynamic deployment conditions. We make intelligence real-time adaptive, leading to safer, more resilient, and more intelligent AI-powered applications (e.g., safer embodied intelligence). The lab has consistently been innovating on soft real-time ML (SRTML) inference efficiency since 2019. Our research encompasses the entire AI infrastructure stack, from foundational system design to the development of efficient training and inference algorithms. 
 
 # Recent News
-
-- 🎉 [RocketKV](https://github.com/NVlabs/RocketKV) (ICML'25) Sparse Attention is now integrated in [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM/blob/main/examples/sparse_attention/RocketKV.md) 
-- Our paper on LLM training performance modeling via GPU emulation, [Maya](https://arxiv.org/abs/2503.20191) has been accepted at EuroSys'26.
+- 🎉 Our paper on Disentangling Information Transfer and Optimization in Intermediate-layer GNN Distillation accepted to ICLR'27!
+- Presented common pitfalls and best practices in [LLM inference evaluation](https://arxiv.org/pdf/2507.09019) at SoCC'26, Singapore!
+- Presented [Medha](https://arxiv.org/abs/2409.17264v4) at the ACM Symposium on Cloud Computing (SoCC'26), Singapore!
+- 🎉 [RocketKV](https://github.com/NVlabs/RocketKV) (ICML'25) Sparse Attention is now integrated into [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM/blob/main/examples/sparse_attention/RocketKV.md) 
+- Our paper on LLM training performance modeling via GPU emulation, [Maya](https://arxiv.org/abs/2503.20191) presented at EuroSys'26.
 - 🎉 Congratulations to Payman Behnam, Amey Agrawal, Alind Khare, and Dhruv Garg! Three papers accepted at ACM SIGOPS Operating Systems Review, July 2025.
-- Our papers on common anti-patterns in LLm Inference systems evaluations is now on [Arxiv](https://arxiv.org/pdf/2507.09019).
+- Our paper on common anti-patterns in LLM Inference systems evaluations is now on [Arxiv](https://arxiv.org/pdf/2507.09019).
 - Prof. Tumanov recognized with the Spring [2025 CIOS Honor Roll](https://blog.ctl.gatech.edu/2025/06/11/spring-2025-honor-roll/) - third semester in a row.
 - Congratulations to Prof. Alexey Tumanov for being recognized with the College of Computing [Outstanding Junior Faculty Research Award](https://issuu.com/gt-computing/docs/2025_coc_awards_booklet_v1) in the Spring of 2025!
 - SuperServe accepted at NSDI'25! [Paper](https://www.usenix.org/conference/nsdi25/presentation/khare) and [Video](https://www.youtube.com/watch?v=rErbqtM7Lvc)
